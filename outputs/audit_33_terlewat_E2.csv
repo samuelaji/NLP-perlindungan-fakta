@@ -1,0 +1,34 @@
+doc_id,kategori,entitas,status,keterangan
+D01,PLACE,Kecamatan Sukolilo,Omission nyata,Tidak muncul di E2 (hanya menyebut Surabaya)
+D01,PLACE,Kecamatan Gubeng,Omission nyata,Tidak muncul di E2 (hanya menyebut Surabaya)
+D01,NUMBER,2 siswa,False negative evaluasi,Ada di E2 sebagai kata terbilang 'dua siswa'
+D01,NUMBER,Desil 1-4,Omission nyata,"Hanya menulis 'Desil 4', rentang umum Desil 1-4 tidak disebut"
+D02,PLACE,Desa Bangunredja,Omission nyata,Detail lokasi asal di naskah tidak masuk ringkasan
+D02,PLACE,Pasundan,Omission nyata,Detail wilayah di naskah tidak masuk ringkasan
+D02,DATE,1970,Omission nyata,"Tahun penulisan puisi 'Bandung–Djakarta, 1970' hilang (diganti 'tahun 50-an')"
+D03,PLACE,Hindia Belanda,Omission nyata,Digeneralisasi menjadi 'penjajah'
+D03,PLACE,Jepang,Omission nyata,Digeneralisasi menjadi 'penjajah'
+D03,PLACE,Jawa Timur,Omission nyata,Tidak disebut di E2 maupun e2_fakta_ekstrak (sumber: 'Jawa Wetan')
+D04,PLACE,Indonesia,Omission nyata,Konteks cuaca laut Indonesia dihilangkan
+D04,ORG,Antara,Omission nyata,Sumber kutipan berita tidak disebut
+D04,DATE,22.00 WIB,False negative evaluasi,Ada di E2 sebagai 'pukul 22.00' tanpa 'WIB'
+D04,NUMBER,2 unit rumah,False negative evaluasi,Ada di E2 sebagai kata terbilang 'dua unit rumah'
+D04,NUMBER,2 orang tewas,False negative evaluasi,Ada di E2 sebagai kata terbilang 'dua orang tewas'
+D04,NUMBER,2 orang diduga tertimbun,Omission nyata,Jumlah korban diduga tertimbun hilang di E2
+D05,PLACE,Papua Selatan,False negative evaluasi,Ada di E2 sebagai bentuk Jawa 'Papua Kidul'
+D05,PLACE,Gedung UKM,Omission nyata,Lokasi nobar tidak disebut (sumber: 'Gedhung UKM')
+D05,ORG,Jurnal JPIM,Omission nyata,Hanya menulis 'penelitian Seno tahun 2025' tanpa nama jurnal
+D05,NUMBER,10 orang,Omission nyata,Syarat minimal peserta nobar tidak disebut (sumber: 'sepuluh wong')
+D06,PLACE,Jawa Timur,Omission nyata,Tidak disebut di E2 (sumber: 'Jawi Wetan')
+D06,ORG,Kementerian Kesehatan RI,False negative evaluasi,Ada di E2 dengan ejaan sumber 'Kementrian Kesehatan RI'
+D06,ORG,Band Rapres,Omission nyata,"Hanya menyebut 'Rumah Anak Prestasi', nama 'Band Rapres' hilang"
+D06,DATE,10.00-15.00,False negative evaluasi,Ada di E2 sebagai 'dari jam 10 pagi hingga jam 3 sore'
+D06,NUMBER,5 tahun,False negative evaluasi,Ada di E2 sebagai 'yang ke-5' (menggeser makna durasi menjadi urutan)
+D06,NUMBER,"18,9 juta",False negative evaluasi,"Ada di E2 dengan kata Jawa '18,9 yuta'"
+D08,NUMBER,lebih dari 1 juta derajat,Omission nyata,Suhu matahari (>1 juta derajat) tidak diekstrak maupun diringkas
+D09,PERSON,Damar Eko Prasetyo,False negative evaluasi,Ada di E2 sebagai varian ejaan sumber 'Damar Eko Prasetya'
+D09,PLACE,Jalan Sriwijaya,False negative evaluasi,Ada di E2 sebagai bentuk Jawa 'dalan Sriwijaya'
+D09,PLACE,Jalan Lobak RT06,False negative evaluasi,Ada di E2 sebagai 'dalan Lobak RT06' (tetapi salah peran lokasi!)
+D09,NUMBER,2 orang tewas,False negative evaluasi,Ada di E2 sebagai 'menewaskan loro (2) orang'
+D10,NUMBER,Rp 500 ribuan,False negative evaluasi,Ada di E2 sebagai bentuk Jawa 'Rp 500 ewunan'
+D10,NUMBER,5-10 meter,False negative evaluasi,Ada di E2 sebagai 'jarak 5 hingga 10 meter'
