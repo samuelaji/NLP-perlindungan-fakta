@@ -1,0 +1,15 @@
+1. Mihalcea, R., & Tarau, P. (2004). TextRank: Bringing Order into Text. In Proceedings of the 2004 Conference on Empirical Methods in Natural Language Processing (EMNLP 2004), pp. 404-411, Barcelona, Spain. Association for Computational Linguistics.
+
+2. Lin, C.-Y. (2004). ROUGE: A Package for Automatic Evaluation of Summaries. In Text Summarization Branches Out: Proceedings of the ACL-04 Workshop, pp. 74-81, Barcelona, Spain. Association for Computational Linguistics.
+
+3. Kurniawan, K., & Louvan, S. (2018). IndoSum: A New Benchmark Dataset for Indonesian Text Summarization. In 2018 International Conference on Asian Language Processing (IALP), pp. 215-220, Bandung, Indonesia. IEEE. DOI: 10.1109/IALP.2018.8629109. Repository: https://github.com/kata-ai/indosum
+
+4. Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, E. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12(85), 2825-2830.
+
+5. Hagberg, A. A., Schult, D. A., & Swart, P. J. (2008). Exploring Network Structure, Dynamics, and Function using NetworkX. In Proceedings of the 7th Python in Science Conference (SciPy 2008), pp. 11-15, Pasadena, CA, USA.
+
+6. Google AI for Developers. Gemini API Documentation (generateContent REST API, v1beta). Diakses Desember 2026 dari https://ai.google.dev/
+
+7. Hunter, J. D. (2007). Matplotlib: A 2D Graphics Environment. Computing in Science & Engineering, 9(3), 90-95.
+
+8. McKinney, W. (2010). Data Structures for Statistical Computing in Python (pandas). In Proceedings of the 9th Python in Science Conference (SciPy 2010), pp. 56-61.
