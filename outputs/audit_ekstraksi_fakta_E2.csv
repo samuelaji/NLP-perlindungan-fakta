@@ -1,0 +1,7 @@
+kategori,gold_total,ekstrak_total,recall_ekstrak,approx_precision,f1_ekstrak
+PERSON,44,55,1.0,0.8182,0.9
+PLACE,43,42,0.6744,0.6905,0.6824
+ORG,28,28,0.7143,0.8929,0.7937
+DATE,26,25,0.8077,0.84,0.8235
+NUMBER,24,28,0.125,0.1071,0.1154
+TOTAL (MICRO),165,178,0.7091,0.691,0.6999
