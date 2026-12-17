@@ -1,0 +1,4 @@
+metode,rouge1_f1_rata,rougeL_f1_rata,fakta_cocok_total,fakta_total,fakta_micro,fakta_macro
+E0,0.2705,0.1929,28,165,0.1697,0.1561
+E1,0.4233,0.3039,33,165,0.2,0.2115
+E2,0.568,0.3836,132,165,0.8,0.8096
