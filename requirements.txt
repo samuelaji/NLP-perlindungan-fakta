@@ -1,0 +1,7 @@
+pandas
+matplotlib
+scikit-learn
+networkx
+requests
+google-genai
+python-dotenv
