@@ -1,0 +1,31 @@
+doc_id,kategori,missed_gold,extra_atau_salah_ekstrak
+D01,PERSON,,Pak Eri
+D01,PLACE,,Tomsk State University
+D01,NUMBER,2 siswa; Desil 4; Desil 1-4,loro; 4; 1
+D02,PERSON,,Atikunratap; Mas Har; Mas Ton; Mas Bin
+D02,PLACE,Desa Bangunredja; Pasundan,
+D02,DATE,,taun 50-an
+D02,NUMBER,No. 49,49
+D03,PERSON,,Besut; Rusmini; Sawunggaling; Sakera
+D03,PLACE,Hindia Belanda; Jepang; Jawa Timur,
+D03,DATE,abad ke-20,wiwitan abad kaping-20
+D04,PLACE,Jawa Barat,Provinsi Jawa kulon
+D04,ORG,Antara,Pamerentah Provinsi Jabar
+D04,DATE,22.00 WIB,mau bengi
+D04,NUMBER,2 unit rumah; 2 orang tewas; 2 orang diduga tertimbun,22.00; loro
+D05,PLACE,Indonesia; Papua Selatan; Gedung UKM,Papua Kidul; Universitas Mataram; Universitas Khairun
+D05,ORG,Jurnal JPIM; Universitas Mataram; Universitas Khairun,
+D05,DATE,1997-2012,
+D05,NUMBER,95 menit; 10 orang; 21 kasus,95; 1997; 2012; 10; 21
+D06,PLACE,Indonesia; Jawa Timur,
+D06,ORG,Kementerian Kesehatan RI; Band Rapres,Kementrian Kesehatan RI
+D06,DATE,2019; 10.00-15.00,
+D06,NUMBER,"5 tahun; 18,9 juta; 3 narasumber; 38 peserta","5; 10; 3; 18,9 yuta; 3; 38"
+D08,NUMBER,lebih dari 1 juta derajat,
+D09,PERSON,,Damar Eko Prasetya
+D09,PLACE,Semarang; Jalan Sriwijaya; Jalan Lobak RT06,dalan Sriwijaya; Rumah sakit; RS Roemani; dalan Lobak RT06; kamar mayit; RSUP dr Kariadi; TKP
+D09,ORG,RS Roemani; RSUP dr Kariadi,Honda
+D09,DATE,,wingi
+D09,NUMBER,2 orang tewas,loro (2)
+D10,PLACE,,SMPN 1 Jetis
+D10,NUMBER,kelas 9; juara 2; 4 bulan; Rp 500 ribuan; 5-10 meter,9; 2; 4; Rp 500 ewunan; 05; 5; 10
